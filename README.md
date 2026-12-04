@@ -17,12 +17,15 @@
     <img src="https://img.shields.io/badge/DEGREE-B.Tech%20CSE%20(2023--2027)-0D1117?style=for-the-badge&labelColor=06B6D4&logo=academicons&logoColor=white" alt="Academic Badge" />
     <img src="https://img.shields.io/badge/CERTIFIED-OCI%202025%20AI%20Foundations-0D1117?style=for-the-badge&labelColor=0284C7&logo=oracle&logoColor=white" alt="Certification Badge" />
     <img src="https://img.shields.io/badge/BASE-Ghaziabad%2C%20India-0D1117?style=for-the-badge&labelColor=0369A1&logo=googlemaps&logoColor=white" alt="Location Badge" />
-    <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=TELEMETRY+VIEWS&color=06B6D4&style=for-the-badge" alt="Profile Views" />
+    <img src="https://komarev.com/ghpvc/?username=Yash-041&label=TELEMETRY+VIEWS&color=06B6D4&style=for-the-badge" alt="Profile Views" />
   </p>
 
   <!-- Direct Uplinks -->
   <p>
-    <a href="https://YOUR_LINKEDIN_URL](https://www.linkedin.com/in/sharmayash11/">
+    <a href="https://yash-portfolio-nine-liart.vercel.app/">
+      <img src="https://img.shields.io/badge/Portfolio-06B6D4?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/sharmayash11/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:yashsharma959931@gmail.com">
@@ -55,12 +58,12 @@ Enterprise-focused **AI/ML Engineer** specializing in model design, Generative A
 
 <div align="center">
 
-  <!-- Optional: Replace the URL below with a screenshot or GIF of your live portfolio -->
-  <!-- <a href="https://YOUR_PORTFOLIO_URL"><img src="assets/portfolio-preview.gif" width="85%" alt="Interactive Portfolio Preview" /></a> -->
+  <!-- Optional: Add a screenshot or GIF to assets/portfolio-preview.gif and uncomment below -->
+  <!-- <a href="https://yash-portfolio-nine-liart.vercel.app/"><img src="assets/portfolio-preview.gif" width="85%" alt="Interactive Portfolio Preview" /></a> -->
 
   <br/>
 
-  <a href="https://YOUR_PORTFOLIO_URL](https://yash-portfolio-nine-liart.vercel.app/">
+  <a href="https://yash-portfolio-nine-liart.vercel.app/">
     <img src="https://img.shields.io/badge/⚡_LAUNCH_INTERACTIVE_PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00F5D4&color=06B6D4" alt="Launch Portfolio" />
   </a>
 
@@ -176,11 +179,4 @@ Enterprise-focused **AI/ML Engineer** specializing in model design, Generative A
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-041&bg_color=0D1117&color=38BDF8&line=00F5D4&point=F8FAFC&area=true&hide_border=false&border_color=1E293B" width="100%" alt="Contribution Activity Graph" />
-
-</div>
-
----
-
-<!-- Futuristic Footer Wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:111C33,100:090D16&height=120&section=footer&text=ENGINEERED%20WITH%20PRECISION%20%E2%80%A2%20DRIVEN%20BY%20AI&fontSize=14&fontColor=38BDF8&fontAlignY=70" width="100%" alt="Footer Banner" />
+  <img src="
