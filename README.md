@@ -22,7 +22,7 @@
 
   <!-- Direct Uplinks -->
   <p>
-    <a href="https://YOUR_LINKEDIN_URL">
+    <a href="https://YOUR_LINKEDIN_URL](https://www.linkedin.com/in/sharmayash11/">
       <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:yashsharma959931@gmail.com">
@@ -60,7 +60,7 @@ Enterprise-focused **AI/ML Engineer** specializing in model design, Generative A
 
   <br/>
 
-  <a href="[https://YOUR_PORTFOLIO_URL](https://yash-portfolio-nine-liart.vercel.app/)">
+  <a href="https://YOUR_PORTFOLIO_URL](https://yash-portfolio-nine-liart.vercel.app/">
     <img src="https://img.shields.io/badge/⚡_LAUNCH_INTERACTIVE_PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00F5D4&color=06B6D4" alt="Launch Portfolio" />
   </a>
 
@@ -167,16 +167,16 @@ Enterprise-focused **AI/ML Engineer** specializing in model design, Generative A
 
 <div align="center">
 
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&bg_color=0D1117&title_color=00F5D4&text_color=CBD5E1&icon_color=38BDF8&border_color=1E293B" alt="GitHub Stats" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&bg_color=0D1117&title_color=00F5D4&text_color=CBD5E1&border_color=1E293B" alt="Top Languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Yash-041&show_icons=true&bg_color=0D1117&title_color=00F5D4&text_color=CBD5E1&icon_color=38BDF8&border_color=1E293B" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yash-041&layout=compact&bg_color=0D1117&title_color=00F5D4&text_color=CBD5E1&border_color=1E293B" alt="Top Languages" />
 
   <br/><br/>
 
-  <img src="https://streak-stats.demolab.com?user=YOUR_GITHUB_USERNAME&background=0D1117&border=1E293B&stroke=1E293B&ring=00F5D4&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00F5D4&sideLabels=38BDF8&dates=94A3B8" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com?user=Yash-041&background=0D1117&border=1E293B&stroke=1E293B&ring=00F5D4&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00F5D4&sideLabels=38BDF8&dates=94A3B8" alt="GitHub Streak" />
 
   <br/><br/>
 
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&bg_color=0D1117&color=38BDF8&line=00F5D4&point=F8FAFC&area=true&hide_border=false&border_color=1E293B" width="100%" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-041&bg_color=0D1117&color=38BDF8&line=00F5D4&point=F8FAFC&area=true&hide_border=false&border_color=1E293B" width="100%" alt="Contribution Activity Graph" />
 
 </div>
 
