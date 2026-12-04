@@ -179,4 +179,11 @@ Enterprise-focused **AI/ML Engineer** specializing in model design, Generative A
 
   <br/><br/>
 
-  <img src="
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-041&bg_color=0D1117&color=38BDF8&line=00F5D4&point=F8FAFC&area=true&hide_border=false&border_color=1E293B" width="100%" alt="Contribution Activity Graph" />
+
+</div>
+
+---
+
+<!-- Futuristic Footer Wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:111C33,100:090D16&height=120&section=footer&text=ENGINEERED%20WITH%20PRECISION%20%E2%80%A2%20DRIVEN%20BY%20AI&fontSize=14&fontColor=38BDF8&fontAlignY=70" width="100%" alt="Footer Banner" />
