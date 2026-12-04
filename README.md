@@ -60,7 +60,7 @@ Enterprise-focused **AI/ML Engineer** specializing in model design, Generative A
 
   <br/>
 
-  <a href="https://YOUR_PORTFOLIO_URL">
+  <a href="[https://YOUR_PORTFOLIO_URL](https://yash-portfolio-nine-liart.vercel.app/)">
     <img src="https://img.shields.io/badge/⚡_LAUNCH_INTERACTIVE_PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=00F5D4&color=06B6D4" alt="Launch Portfolio" />
   </a>
 
