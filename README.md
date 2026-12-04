@@ -113,7 +113,7 @@ Open to Software Engineering, AI and Generative AI roles</p>
 
 <img src="https://streak-stats.demolab.com?user=Yash-041&background=0D1117&border=1E293B&stroke=1E293B&ring=00F5D4&fire=38BDF8&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=00F5D4&sideLabels=38BDF8&dates=94A3B8" alt="GitHub streak" />
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-041&bg_color=0D1117&color=38BDF8&line=00F5D4&point=F8FAFC&area=true&border_color=1E293B" width="100%" alt="Contribution activity graph" />
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-041&bg_color=0D1117&color=38BDF8&line=00F5D4&point=F8FAFC&area=true&border_color=1E293B" width="100%" alt="Contribution activity graph" /> -->
 
 <img src="https://raw.githubusercontent.com/Yash-041/Yash-041/output/snake.svg" width="100%" alt="Contribution snake animation" />
 
