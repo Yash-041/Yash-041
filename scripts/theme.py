@@ -15,6 +15,16 @@ THEMES = {
     "amber":   ("F59E0B", "FCD34D", "FB923C"),
     "rose":    ("F43F5E", "FDA4AF", "E879F9"),
     "blue":    ("3B82F6", "93C5FD", "22D3EE"),
+    "royal":   ("6366F1", "A5B4FC", "FACC15"),  
+    "sunset":  ("F97316", "FDBA74", "EC4899"),  
+    "aurora":  ("14B8A6", "5EEAD4", "A78BFA"), 
+    "cyberpunk":("D946EF", "F0ABFC", "22D3EE"),  
+    "ocean":   ("0EA5E9", "7DD3FC", "2DD4BF"),  
+    "crimson": ("EF4444", "FCA5A5", "F59E0B"),  
+    "lavender":("A78BFA", "DDD6FE", "34D399"),  
+    "neon":    ("84CC16", "BEF264", "06B6D4"),  
+    "coral":   ("FB7185", "FECDD3", "FBBF24"),  
+    "galaxy":  ("7C3AED", "C4B5FD", "38BDF8"),  
 }
 current = json.loads(STATE.read_text())["name"] if STATE.exists() else "cyan"
 name = sys.argv[1] if len(sys.argv) > 1 else random.choice([n for n in THEMES if n != current])
