@@ -117,3 +117,16 @@ md = re.sub(r'https://[^"\s]+', lambda m: re.sub("|".join(swap), lambda c: swap[
 readme.write_text(md, encoding="utf-8")
 STATE.write_text(json.dumps({"name": name, "snake": THEMES[name][1]}))
 print(current, "->", name)
+
+import os
+
+def blend(a, b, k):
+    # a aur b hex strings hain (bina #), k 0..1 ke beech ka ratio
+    ca = [int(a[i:i+2], 16) for i in (0, 2, 4)]
+    cb = [int(b[i:i+2], 16) for i in (0, 2, 4)]
+    return "".join(f"{round(x + (y - x) * k):02X}" for x, y in zip(ca, cb))
+
+dots = ",".join(blend("161B22", THEMES[name][0], k) for k in (0, .3, .55, .8, 1))
+if os.environ.get("GITHUB_OUTPUT"):
+    with open(os.environ["GITHUB_OUTPUT"], "a") as f:
+        f.write(f"snake={THEMES[name][1]}\ndots={dots}\n")
