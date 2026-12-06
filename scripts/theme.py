@@ -9,11 +9,11 @@ A = str(ROOT / "assets") + "/"
 STATE = ROOT / "assets" / "theme.json"
 # name: (primary, bright, secondary)
 THEMES = {
-    "cyan":    ("06B6D4", "00F5D4", "38BDF8"),
-    "violet":  ("8B5CF6", "C4B5FD", "F472B6"),
-    "emerald": ("10B981", "6EE7B7", "A3E635"),
-    "amber":   ("F59E0B", "FCD34D", "FB923C"),
-    "rose":    ("F43F5E", "FDA4AF", "E879F9"),
+    # "cyan":    ("06B6D4", "00F5D4", "38BDF8"),
+    # "violet":  ("8B5CF6", "C4B5FD", "F472B6"),
+    # "emerald": ("10B981", "6EE7B7", "A3E635"),
+    # "amber":   ("F59E0B", "FCD34D", "FB923C"),
+    # "rose":    ("F43F5E", "FDA4AF", "E879F9"),
     "blue":    ("3B82F6", "93C5FD", "22D3EE"),
 }
 current = json.loads(STATE.read_text())["name"] if STATE.exists() else "cyan"
