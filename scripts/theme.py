@@ -126,7 +126,7 @@ def blend(a, b, k):
     cb = [int(b[i:i+2], 16) for i in (0, 2, 4)]
     return "".join(f"{round(x + (y - x) * k):02X}" for x, y in zip(ca, cb))
 
-dots = ",".join(blend("161B22", THEMES[name][0], k) for k in (0, .3, .55, .8, 1))
+dots = ",".join("#" + blend("161B22", THEMES[name][0], k) for k in (0, .3, .55, .8, 1))
 if os.environ.get("GITHUB_OUTPUT"):
     with open(os.environ["GITHUB_OUTPUT"], "a") as f:
-        f.write(f"snake={THEMES[name][1]}\ndots={dots}\n")
+        f.write(f"snake=#{THEMES[name][1]}\ndots={dots}\n")
