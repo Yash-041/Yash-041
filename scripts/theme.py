@@ -37,7 +37,7 @@ def svg(name,w,h,css,body,label):
 def t(x,y,s,size,fill,extra=''):
     return f'<text x="{x}" y="{y}" font-size="{size}" fill="{fill}" {extra}>{escape(s)}</text>'
 
-code=[('>>> from yash import Engineer',T),('>>> me = Engineer(role="SWE")',W),('>>> me.build("Agentic RAG")',C),('>>> me.serve(api="FastAPI")',S),('status: open_to_work = True','#4ADE80')]
+code=[('>>> from yash import Engineer',T),('>>> me = Engineer(role="SWE")',W),('>>> me.build("Agentic RAG")',C),('>>> me.serve(api="FastAPI")',S),('status: open_to_work = False','#4ADE80')]
 def terminal(x,y,w,fs):
     h=len(code)*(fs+13)+56
     s=f'<rect x="{x}" y="{y}" width="{w}" height="{h}" rx="10" fill="#0D1117" stroke="#1E293B"/>'
