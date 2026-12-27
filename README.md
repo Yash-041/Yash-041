@@ -3,118 +3,94 @@
 <a href="https://yash-portfolio-nine-liart.vercel.app/">
   <picture>
     <source media="(max-width: 600px)" srcset="assets/hero-mobile.svg" />
-    <img src="assets/hero.svg" width="100%" alt="Yash Sharma - Software Engineer, AI and Generative AI" />
+    <img src="assets/hero.svg" width="100%" alt="Yash Sharma. Software engineer, AI and generative AI. Yash builds agentic RAG systems, async AI services and tools that read code." />
   </picture>
 </a>
 
 <p>
-  <a href="https://yash-portfolio-nine-liart.vercel.app/"><img src="assets/btn-portfolio.svg" width="23%" alt="Portfolio" /></a>
-  <a href="https://github.com/Yash-041"><img src="assets/btn-github.svg" width="23%" alt="GitHub" /></a>
-  <a href="https://www.linkedin.com/in/sharmayash11/"><img src="assets/btn-linkedin.svg" width="23%" alt="LinkedIn" /></a>
-  <a href="mailto:yashsharma959931@gmail.com"><img src="assets/btn-email.svg" width="23%" alt="Email" /></a>
+  <a href="https://yash-portfolio-nine-liart.vercel.app/"><img src="assets/btn-portfolio.svg" width="196" alt="Portfolio" /></a>
+  <a href="https://github.com/Yash-041?tab=repositories"><img src="assets/btn-repos.svg" width="196" alt="Repositories" /></a>
+  <a href="https://www.linkedin.com/in/sharmayash11/"><img src="assets/btn-linkedin.svg" width="196" alt="LinkedIn" /></a>
+  <a href="mailto:yashsharma959931@gmail.com"><img src="assets/btn-email.svg" width="196" alt="Email" /></a>
 </p>
 
-<p><b>B.Tech CSE (2023–2027)</b> · <b>OCI 2025 AI Foundations</b> · Ghaziabad, India<br/>
-Open to Software Engineering, AI and Generative AI roles</p>
-
 </div>
 
-<img src="assets/h-about.svg" width="100%" alt="About me" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/facts-mobile.svg" />
+  <img src="assets/facts.svg" width="100%" alt="Studying: B.Tech CSE, 2023-2027. Certified: OCI 2025 AI Foundations. Based in: Ghaziabad, India. Open to: Software and AI roles." />
+</picture>
+</p>
 
-**Software Engineer | AI & Generative AI**. I design models, Generative AI systems and predictive pipelines, and take them through to deployment.
+<p><img src="assets/h-about.svg" width="100%" alt="About me" /></p>
 
-<img src="assets/rag-pipeline.svg" width="100%" alt="Agentic RAG pipeline: query, retrieve, grade, generate, cite" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/text-about-me-mobile.svg" />
+  <img src="assets/text-about-me.svg" width="100%" alt="I build AI software that can show where its answers come from: a tutor that cites the page, and a code explorer that points to the source line. What I do: Design models, generative AI systems and predictive pipelines, and take them through to deployment. Mostly Python, FastAPI, LangGraph and vector search. Recently: Six months as an AI/ML engineer intern at Tridevum Technology, building async AI services and document retrieval. Right now: Developing CODEREVEAL, evaluating PrepMind for a research paper, and writing Volume 2 of my book." />
+</picture>
+</p>
 
-<img src="assets/h-experience.svg" width="100%" alt="Experience" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/about-mobile.svg" />
+  <img src="assets/about.svg" width="100%" alt="Yash as a Python class: studies B.Tech CSE, 2023 to 2027. Interned at Tridevum Technology. Building PrepMind and CODEREVEAL. Co-wrote Code in Python, Think in AI. Open to software, AI and GenAI roles." />
+</picture>
+</p>
 
-### **AI/ML Engineer Intern** — Tridevum Technology
-`Feb 2026 – Aug 2026` | `Delhi-NCR, India`
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/rag-pipeline-mobile.svg" />
+  <img src="assets/rag-pipeline.svg" width="100%" alt="Agentic RAG pipeline: query, retrieve, grade, generate, cite. Pages graded as not relevant trigger another search." />
+</picture>
+</p>
 
-- **Async AI Microservices:** Built asynchronous Python services using **FastAPI** to interface with OpenAI and Gemini APIs, implementing rate limiting, retry resilience, and structured logging.
-- **Enterprise RAG Pipelines:** Engineered custom retrieval workflows using **ChromaDB** with semantic chunking for high-precision contextual retrieval across enterprise knowledge bases.
-- **Structured Outputs & Demos:** Enforced **JSON Schema** prompt constraints to curb hallucinations and shipped interactive evaluation dashboards with **Streamlit**.
+<p><img src="assets/h-experience.svg" width="100%" alt="Experience" /></p>
 
-<img src="assets/h-stack.svg" width="100%" alt="Tech Stack" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/text-experience-mobile.svg" />
+  <img src="assets/text-experience.svg" width="100%" alt="AI/ML Engineer Intern. Tridevum Technology, Delhi-NCR. February to August 2026. Async AI services: Built asynchronous Python services with FastAPI for the OpenAI and Gemini APIs, with rate limiting, retries and structured logging. Enterprise RAG: Engineered retrieval over company knowledge bases using ChromaDB and semantic chunking, so searches return the right context. Structured outputs: Enforced JSON Schema on model answers to curb hallucinations, and shipped evaluation dashboards in Streamlit. Built with FastAPI, OpenAI, Gemini, ChromaDB, Streamlit." />
+</picture>
+</p>
 
-| Layer | Technologies & Frameworks |
-| :--- | :--- |
-| **Core Languages** | `Python (AsyncIO, OOP)` `SQL` `Java` `C++` `Bash` |
-| **AI / ML Modeling** | `PyTorch` `Scikit-Learn` `NumPy` `Pandas` `OpenCV` `Pydantic` |
-| **GenAI & Agentic Orchestration** | `LangChain` `LangGraph` `LlamaIndex` `FastAPI` `Streamlit` `Gradio` |
-| **Vector Search & Databases** | `pgvector` `ChromaDB` `FAISS` `Pinecone` `PostgreSQL` `MySQL` |
-| **DevOps & Cloud** | `Docker` `Git / GitHub` `Postman` `Linux` `Oracle Cloud Infrastructure (OCI)` |
+<p><img src="assets/h-stack.svg" width="100%" alt="Tech Stack" /></p>
 
-<img src="assets/h-projects.svg" width="100%" alt="Projects" />
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-mobile.svg" />
+  <img src="assets/stack.svg" width="100%" alt="Tech stack drawn as books on a shelf. Languages: Python, SQL, Java, C++, Bash. Machine learning: PyTorch, Scikit-Learn, NumPy, Pandas, OpenCV, Pydantic. GenAI and agents: LangChain, LangGraph, LlamaIndex, FastAPI, Streamlit, Gradio. Data and vector search: pgvector, ChromaDB, FAISS, Pinecone, PostgreSQL, MySQL. DevOps and cloud: Docker, Git, Postman, Linux, Oracle Cloud Infrastructure." />
+</picture>
+</p>
 
-<details open>
-<summary><b>🧠 PrepMind AI — Agentic IIT-JEE Prep Platform</b></summary>
-<br/>
+<p><img src="assets/h-projects.svg" width="100%" alt="Projects" /></p>
 
-`LangGraph` `FastAPI` `PostgreSQL` `pgvector` `React`
+<p><a href="https://github.com/Yash-041/PrepMind"><img src="assets/project-prepmind.svg" width="100%" alt="PrepMind AI. Agentic IIT-JEE prep platform. Open repository." /></a></p>
 
-- **Corrective Agentic RAG:** Built a stateful **LangGraph**-orchestrated tutor grounded over 129 NCERT and IIT-JEE PDFs with verifiable page-level citations.
-- **Adaptive Practice Engine:** Designed personalized 20-question daily practice sets with streak tracking and an adaptive 75-question JEE mock exam simulator.
-- **Research Evaluation:** Evaluating retrieval precision and adaptive assessment performance in an accompanying IEEE-style research manuscript.
+<p><a href="https://github.com/Yash-041/AI-CODEBASE-INTELLIGENCE-PROGRAM"><img src="assets/project-codereveal.svg" width="100%" alt="CODEREVEAL. Makes unfamiliar codebases readable. Open repository." /></a></p>
 
-</details>
+<p><img src="assets/h-publications.svg" width="100%" alt="Publications" /></p>
 
-<details>
-<summary><b>🩺 HCare — Offline-First Clinical AI Platform</b></summary>
-<br/>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/publications-mobile.svg" />
+  <img src="assets/publications.svg" width="100%" alt="Code in Python, Think in AI. Volume 1 was published in August 2026. Volume 2 is being written." />
+</picture>
+</p>
 
-`Local LLMs` `Whisper STT` `OCR` `Python` `TypeScript` `Docker`
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/text-books-mobile.svg" />
+  <img src="assets/text-books.svg" width="100%" alt="Code in Python, Think in AI. Co-authored with Kripa Shankar Sharma. Volume 1: Python fundamentals meet AI engineering: OOP, AsyncIO, algorithmic problem-solving and clean workflows. On Amazon, Flipkart and NotionPress. Volume 2: The full path to production: enterprise RAG, agentic workflows, FastAPI model serving, Docker and evaluation pipelines. Being written now." />
+</picture>
+</p>
 
-- **On-Device Intelligence:** Engineered an offline-first clinical documentation workflow executing **Whisper STT**, **OCR**, and local LLM inference inside **Web Workers**.
-- **Privacy-First Storage:** Persisted structured patient notes locally via **IndexedDB** with zero dependency on external cloud connectivity during clinical sessions.
+<p><img src="assets/h-activity.svg" width="100%" alt="GitHub Activity" /></p>
 
-</details>
-
-<details>
-<summary><b>🏥 Healthcare Claim Analysis System</b></summary>
-<br/>
-
-`Python` `SQL` `Pandas` `Scikit-Learn` `FastAPI`
-
-- **Data Ingestion & Anomaly Detection:** Cleaned and structured healthcare billing datasets using Pandas and optimized SQL queries to surface fraudulent claim patterns.
-- **Predictive Classification:** Trained ML models to score claim approval probabilities and route high-risk submissions for audit.
-- **Real-Time Inference API:** Exposed predictions through a lightweight **FastAPI** endpoint for automated reporting.
-
-</details>
-
-<img src="assets/h-publications.svg" width="100%" alt="Publications" />
-
-<details open>
-<summary><b>📘 Published — Code in Python, Think in AI (Vol. 1)</b></summary>
-<br/>
-
-`Amazon` `Flipkart` `NotionPress`
-
-> Co-authored with **Kripa Shankar Sharma**, bridging Python programming fundamentals with practical AI engineering mental models.
-
-- **Key Focus:** Object-Oriented Programming (OOP), AsyncIO, algorithmic problem-solving, and clean engineering workflows.
-- **Status:** Published (Aug 2026).
-
-</details>
-
-<details>
-<summary><b>🚀 In Progress — Code in Python, Think in AI (Vol. 2)</b></summary>
-<br/>
-
-> Comprehensive guide targeting end-to-end enterprise ML lifecycles and modern Generative AI systems.
-
-- **Key Focus:** Enterprise RAG architectures, agentic workflows, FastAPI model serving, Docker containerization, and production evaluation pipelines.
-- **Status:** Actively Writing.
-
-</details>
-
-<img src="assets/h-activity.svg" width="100%" alt="GitHub Activity" />
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Yash-041&background=0D1117&border=1E293B&stroke=1E293B&ring=FCA5A5&fire=F59E0B&currStreakNum=F8FAFC&sideNums=F8FAFC&currStreakLabel=FCA5A5&sideLabels=F59E0B&dates=94A3B8" alt="GitHub streak" />
-
-<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=Yash-041&bg_color=0D1117&color=F59E0B&line=FCA5A5&point=F8FAFC&area=true&border_color=1E293B" width="100%" alt="Contribution activity graph" />  -->
-
-<img src="https://raw.githubusercontent.com/Yash-041/Yash-041/output/snake.svg" width="100%" alt="Contribution snake animation" />
-
-</div>
+<p>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/game-mobile.svg" />
+  <img src="assets/game.svg" width="100%" alt="GitHub contribution calendar for the last 12 months, one box per day, greener for more contributions. Shows the current and best streak. A hammer bonks hamsters popping out of the busiest days. Updated daily." />
+</picture>
+</p>
