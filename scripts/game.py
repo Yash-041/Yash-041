@@ -43,13 +43,13 @@ def draw(t, days):
             ("game-mobile.svg", 520, 26, 17, 62, 20, .74, "last 6 months")):
         skip = max(cells[-1][0] + 1 - weeks, 0)
         shown = [(week - skip, day, date, c) for week, day, date, c in cells if week >= skip]
-        total, box, y0 = sum(c for *_, c in shown), pitch * .8, 164 if w == 900 else 200
-        h = round(y0 + 7 * pitch + 58)
+        total, box, y0 = sum(c for *_, c in shown), pitch * .8, 130 if w == 900 else 192
+        h = round(y0 + 7 * pitch + 50)
         label = f"GitHub contribution calendar: {total:,} contributions in the {period}, one box per day, greener for more. {streak}. A hammer bonks hamsters popping out of the busiest days."
-        body = text(36, 60, f"{total:,} contributions", 36 if w == 900 else 38, t["paper"], "display")
-        body += text(38, 90, f"in the {period}, one box per day", size + 3, t["muted"])
+        body = text(34, 48 if w == 900 else 60, f"{total:,} contributions", 30 if w == 900 else 38, t["paper"], "display")
+        body += text(35, 74 if w == 900 else 90, f"in the {period}, one box per day", size + 3, t["muted"])
 
-        body += text(w - 36, 60, streak, size + 3, t["a"], "sans", END) if w == 900 else text(38, 121, streak, size + 3, t["a"])
+        body += text(w - 36, 48, streak, size + 3, t["a"], "sans", END) if w == 900 else text(35, 121, streak, size + 3, t["a"])
 
         # the calendar; the group lets the board shake when the hammer lands
         seen, months, boxes = None, [], []

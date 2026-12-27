@@ -181,14 +181,14 @@ def hero(t):
             "@keyframes in{from{opacity:0;transform:translateY(12px)}}")
     files = {}
     for filename, w, h, (x, y, name, role, lead, big), place in (
-            ("hero.svg", 1200, 440, (56, 150, 88, 29, 26, 42), (632, 50)),
+            ("hero.svg", 1200, 372, (56, 124, 86, 29, 25, 42), (692, 33)),
             ("hero-mobile.svg", 600, 716, (36, 112, 82, 28, 27, 44), (40, 340))):
-        css, words = streamed(t, x + 4, y + (184 if w == 1200 else 170), big)
+        css, words = streamed(t, x + 4, y + (180 if w == 1200 else 170), big)
         body = (f'<clipPath id="name"><rect y="{y - name}" width="{w}" height="{name + 26}"/></clipPath>'
                 f'<g clip-path="url(#name)"><g class="up">{text(x, y, "Yash Sharma", name, t["paper"], "display", TIGHT)}</g></g>'
                 f'<g class="in d1">{text(x + 4, y + 52, "Software engineer, AI and generative AI", role, t["paper"])}</g>'
-                f'<g class="in d2">{text(x + 4, y + (134 if w == 1200 else 118), "Yash builds", lead, t["muted"])}</g>{words}'
-                + at(*place, f'<g class="in d3">{scene}</g>'))
+                f'<g class="in d2">{text(x + 4, y + (130 if w == 1200 else 118), "Yash builds", lead, t["muted"])}</g>{words}'
+                + at(*place, f'<g class="in d3">{scene}</g>', .9 if w == 1200 else 1))
         files[filename] = svg(w, h, label, scene_css + css + rise, body, ("display", "sans"), t, 24)
     return files
 
@@ -208,14 +208,15 @@ def about(t):
         [("        return ", K), ('["Software", "AI", "GenAI"]', V)],
     ]
     files, dur = {}, 16
-    for filename, w, size, step, side in (("about.svg", 900, 19, 33, True), ("about-mobile.svg", 520, 17, 33, False)):
-        cw, x0, y0 = size * .6, 62 if side else 44, 92
-        h = y0 + len(code) * step + (12 if side else 112)
+    for filename, w, size, step, side in (("about.svg", 900, 16.5, 25, True), ("about-mobile.svg", 520, 17, 29, False)):
+        cw, x0, y0 = size * .6, 62 if side else 44, 70 if side else 82
+        h = y0 + len(code) * step + (0 if side else 96)
         css = f".cv{{animation:{dur}s infinite}}.ct{{animation:{dur}s steps(1) infinite}}"
-        body = rect(0, 0, w, 50, t["panel"])
+        bar = 38 if side else 48
+        body = rect(0, 0, w, bar, t["panel"])
         for i, c in enumerate((t["b"], t["a"], t["c"])):
-            body += f'<circle cx="{26 + i * 20}" cy="25" r="6" fill="{c}"/>'
-        body += text(98, 31, "about_yash.py", 17, t["muted"], "mono")
+            body += f'<circle cx="{26 + i * 20}" cy="{bar / 2:g}" r="5.5" fill="{c}"/>'
+        body += text(98, bar // 2 + 5, "about_yash.py", 16, t["muted"], "mono")
         clock = .5
         for i, parts in enumerate(code):
             y, n = y0 + i * step, sum(len(s) for s, _ in parts)
@@ -237,7 +238,7 @@ def about(t):
             clock += typed + .18
         # running it
         a = clock + .4
-        ox, oy = (618, 92) if side else (28, y0 + len(code) * step + 8)
+        ox, oy = (618, 84) if side else (28, y0 + len(code) * step + 4)
         pc = lambda s: f"{s / dur * 100:.2f}%"
         css += (f".out{{animation:out {dur}s {EASE} infinite}}@keyframes out{{0%,{pc(a)}{{opacity:0;transform:translateY(12px)}}{pc(a + .5)},96%{{opacity:1;transform:none}}98%,100%{{opacity:0;transform:none}}}}"
                 f".yes{{animation:yes {dur}s {EASE} infinite}}@keyframes yes{{0%,{pc(a + .9)}{{opacity:0;transform:translateY(8px)}}{pc(a + 1.3)},96%{{opacity:1;transform:none}}98%,100%{{opacity:0}}}}")
@@ -296,10 +297,12 @@ def headings(t):
     scenes["activity"] = ("GitHub activity", "".join(f'<rect class="fb v" style="animation-delay:{i * .1:.1f}s" x="{i * 20}" y="{76 - h}" width="13" height="{h}" rx="3" fill="{t["acbd"[i % 4]]}"/>' for i, h in enumerate(bars)),
         ".v{transform-origin:bottom;animation:v 3.6s ease-in-out infinite}@keyframes v{50%{transform:scaleY(.45)}}")
     line = f".u{{transform:scaleX(.12);animation:u 7s {EASE} infinite}}@keyframes u{{0%,6%{{transform:scaleX(.12)}}26%,70%{{transform:none}}90%,100%{{transform:scaleX(.12)}}}}"
-    return {f"h-{k}.svg": svg(900, 88, name, css + line,
-                              text(32, 52, name, 38, P, "display") + at(33, 66, f'<rect class="u" width="{len(name) * 18.5:.0f}" height="4" rx="2" fill="{t["acbd"[i % 4]]}"/>')
-                              + at(706, 2, art), ("display",), t, 14)
-            for i, (k, (name, art, css)) in enumerate(scenes.items())}
+    files = {}
+    for i, (k, (name, art, css)) in enumerate(scenes.items()):
+        for suffix, w in (("", 900), ("-mobile", 520)):
+            body = text(26, 38, name, 29, P, "display") + at(27, 48, f'<rect class="u" width="{len(name) * 14:.0f}" height="3" rx="1.5" fill="{t["acbd"[i % 4]]}"/>')
+            files[f"h-{k}{suffix}.svg"] = svg(w, 60, name, css + line, body + at(w - 130, 4, art, .62), ("display",), t, 14)
+    return files
 
 
 # ---------------------------------------------------------------- RAG pipeline
@@ -378,8 +381,13 @@ def pipeline(t):
             body += f'<g class="again">{text(218, (y1 + y2) // 2 + 14, "Not relevant? Search again", 21, t["b"])}</g>'
         else:
             body += f'<g class="again">{text((x1 + x2) // 2, 26, "Not relevant? Search again", 19, t["b"], "sans", MIDDLE)}</g>'
-        caption = text(36, 56, "How my RAG pipeline answers a question", 30 if not vertical else 22, P, "display")
-        files[filename] = svg(w, h + 72, "How my RAG pipeline answers a question: query, retrieve, grade, generate, cite. Pages graded as not relevant trigger another search.", css, caption + at(0, 72, body), ("display", "sans"), t)
+        alt = "How my RAG pipeline answers a question: query, retrieve, grade, generate, cite. Pages graded as not relevant trigger another search."
+        if vertical:
+            out = text(36, 52, "How my RAG pipeline answers a question", 22, P, "display") + at(20, 62, body, .92)
+            files[filename] = svg(w, 730, alt, css, out, ("display", "sans"), t)
+        else:
+            out = "".join(text(36, 78 + i * 32, words, 23, P, "display") for i, words in enumerate(("How my RAG", "pipeline answers", "a question")))
+            files[filename] = svg(w, 186, alt, css, out + at(236, 4, body, .72), ("display", "sans"), t)
     return files
 
 
@@ -395,46 +403,47 @@ def bookshelf(t):
     ]
     books = [(name, t[c]) for c, _, names in layers for name in names]
     files = {}
-    for filename, w, rows, size in (("stack.svg", 900, 2, 21), ("stack-mobile.svg", 520, 4, 24)):
-        per, tall, pad = math.ceil(len(books) / rows), 228 if size == 21 else 250, 34
+    for filename, w, rows, size in (("stack.svg", 900, 1, 16), ("stack-mobile.svg", 520, 3, 21)):
+        per, tall, pad = math.ceil(len(books) / rows), 176 if rows == 1 else 206, 30 if rows == 1 else 26
         css = (f".bk{{animation:bk 9s {EASE} infinite}}@keyframes bk{{0%,17%,100%{{transform:none}}4%{{transform:translateY(-20px)}}8%{{transform:translateY(-20px) rotate(-2.6deg)}}12%{{transform:translateY(3px)}}14.5%{{transform:translateY(-3px)}}}}"
                ".bk{transform-origin:bottom}")
-        body = ""
+        body, gap = "", 3 if rows == 1 else 4
         for r in range(rows):
             row = books[r * per:(r + 1) * per]
             base = (r + 1) * tall - 8
             weights = [1 + (i * 7 + r * 3) % 4 * .12 for i in range(len(row))]
-            unit = (w - 2 * pad - 5 * (len(row) - 1)) / sum(weights)
+            unit = (w - 2 * pad - gap * (len(row) - 1)) / sum(weights)
             x = pad
             for i, (name, color) in enumerate(row):
                 bw = weights[i] * unit
-                bh = min(max(len(name) * size * .56 + 52, 134) + (i * 5 + r) % 4 * 8, tall - 34)
+                bh = min(max(len(name) * size * .56 + 46, 96) + (i * 5 + r) % 4 * 8, tall - 34)
                 mid = x + bw / 2
                 spine = rect(x, base - bh, bw, bh, color, 4)
                 spine += rect(x, base - bh + 11, bw, 3, t["ground"]) + rect(x, base - 15, bw, 3, t["ground"])
                 spine += (f'<text transform="translate({mid + size * .34:.1f} {base - 26:.0f}) rotate(-90)" class="sans" '
                           f'font-size="{size}" fill="{t["ground"]}">{name}</text>')
                 body += f'<g class="fb bk" style="animation-delay:{(r * per + i) * .3 - 9:.1f}s">{spine}</g>'
-                x += bw + 5
+                x += bw + gap
             body += rect(pad - 14, base, w - 2 * pad + 28, 9, t["line"], 3)
-        x, y = pad - 8, rows * tall + 38
+        x, y = pad - 8, rows * tall + 30
         for c, layer, _ in layers:
-            wide = 24 + len(layer) * (8 if rows == 2 else 11.6) + 12
+            wide = 24 + len(layer) * (8 if rows == 1 else 11) + 12
             if x + wide > w - 16:
                 x, y = pad - 8, y + 36
-            body += rect(x, y - 12, 14, 14, t[c], 3) + text(round(x + 22), y, layer, 16 if rows == 2 else 21, t["paper"])
+            body += rect(x, y - 12, 14, 14, t[c], 3) + text(round(x + 22), y, layer, 16 if rows == 1 else 20, t["paper"])
             x += wide
-        files[filename] = svg(w, y + 26, "Tech stack drawn as books on a shelf: " + ", ".join(n for n, _ in books), css, body, ("sans",), t)
+        files[filename] = svg(w, y + 20, "Tech stack drawn as books on a shelf: " + ", ".join(n for n, _ in books), css, body, ("sans",), t)
     return files
 
 
 # ---------------------------------------------------------------- projects
 
-def project(t, title, line, scene, css):
-    css += f".go{{animation:go 3s {EASE} infinite}}@keyframes go{{0%,55%,100%{{transform:none}}75%{{transform:translateX(7px)}}}}"
-    body = text(36, 82, title, 46, t["paper"], "display") + text(38, 124, line, 23, t["muted"])
-    body += text(38, 184, "Open repository", 21, t["a"]) + f'<g class="go">{stroke("M200 177H222M214 169L222 177L214 185", t["a"], 2.8)}</g>'
-    return svg(900, 224, f"{title}. {line}. Open repository", css, body + scene, ("display", "sans"), t)
+def project(t, title, lines, scene, css):
+    css += f".go{{animation:go 3s {EASE} infinite}}@keyframes go{{0%,55%,100%{{transform:none}}75%{{transform:translateX(6px)}}}}"
+    body = text(24, 50, title, 30, t["paper"], "display")
+    body += "".join(text(25, 78 + i * 22, words, 17, t["muted"]) for i, words in enumerate(lines))
+    body += text(25, 134, "Open repository", 16, t["a"]) + f'<g class="go">{stroke("M148 129H164M158 123L164 129L158 135", t["a"], 2.2)}</g>'
+    return svg(480, 156, f"{title}. {' '.join(lines)}. Open repository", css, body + at(12, 20, scene, .52), ("display", "sans"), t, 14)
 
 
 def projects(t):
@@ -453,7 +462,7 @@ def projects(t):
         if i in (2, 3):
             scene += f'<rect class="fb hl" style="animation-delay:{(i - 2) * .3}s" x="738" y="{44 + i * 20}" width="{w + 8}" height="16" rx="3" fill="{t["a"]}"/>'
         scene += rect(742, 49 + i * 20, w, 5, t["ground"] if i in (2, 3) else t["muted"], 2.5)
-    files["project-prepmind.svg"] = project(t, "PrepMind AI", "Agentic IIT-JEE prep platform", scene, css)
+    files["project-prepmind.svg"] = project(t, "PrepMind AI", ("Agentic IIT-JEE", "prep platform"), scene, css)
     # CODEREVEAL: a scan reads the file, and each definition it finds joins the graph
     css = (".sn{transform:translateY(138px);animation:sn 8s ease-in-out infinite}@keyframes sn{0%,6%{transform:none;opacity:1}46%,90%{transform:translateY(138px);opacity:1}95%{opacity:0;transform:translateY(138px)}96%{opacity:0;transform:none}100%{opacity:1;transform:none}}"
            ".eg{stroke-dasharray:1 1.2;animation:8s ease-in-out infinite}.nd{transform-origin:center;animation:8s infinite}")
@@ -476,42 +485,9 @@ def projects(t):
         css += f".sg{k}{{opacity:0;animation:sg{k} 8s ease-in-out infinite}}@keyframes sg{k}{{0%,{s}%{{opacity:0;transform:translate({ax}px,{ay}px)}}{s + 1}%{{opacity:1;transform:translate({ax}px,{ay}px)}}{s + 9}%{{opacity:1;transform:translate({bx}px,{by}px)}}{s + 10}%,100%{{opacity:0;transform:translate({bx}px,{by}px)}}}}"
         scene += f'<circle class="sg{k}" r="5.5" fill="{P}" stroke="{t["ground"]}" stroke-width="2"/>'
     scene += f'<rect class="sn" x="490" y="40" width="154" height="4" rx="2" fill="{t["a"]}"/>'
-    files["project-codereveal.svg"] = project(t, "CODEREVEAL", "Makes unfamiliar codebases readable", scene, css)
-    return files
-
-
-# ---------------------------------------------------------------- publications
-
-def publications(t):
-    P, G = t["paper"], t["ground"]
-
-    def cover(color, ink, volume, extra=""):
-        out = rect(0, 0, 142, 192, color, 6, extra) + rect(13, 0, 3, 192, ink, 0, 'opacity=".35"')
-        for i, s in enumerate(("Code in", "Python,", "Think in AI")):
-            out += text(28, 44 + i * 24, s, 18, ink, "display")
-        return out + text(28, 170, volume, 16, ink)
-
-    css = (f".cv{{animation:cv 7s {EASE} infinite}}@keyframes cv{{0%,12%,88%,100%{{transform:none}}34%,66%{{transform:skewY(-9deg) scaleX(.62)}}}}"
-           ".wr{stroke-dasharray:1 1.2;animation:wr 8s ease-in-out infinite}@keyframes wr{0%{stroke-dashoffset:1.1}16%,88%{stroke-dashoffset:0}100%{stroke-dashoffset:-1.1}}"
-           ".pen{animation:pen 1.4s ease-in-out infinite}@keyframes pen{50%{transform:translate(9px,-5px)}}"
-           ".dr{stroke-dasharray:9 8;animation:dr 2.4s linear infinite}@keyframes dr{to{stroke-dashoffset:-34}}")
-    files = {}
-    for filename, w, h, spots in (("publications.svg", 900, 260, ((40, 34), (482, 34))),
-                                  ("publications-mobile.svg", 520, 500, ((36, 34), (36, 274)))):
-        (x1, y1), (x2, y2) = spots
-        inside = rect(4, 5, 142, 186, t["muted"], 5) + rect(0, 4, 141, 184, P, 4)
-        inside += "".join(rect(62 if i % 2 else 58, 30 + i * 18, 66 - i % 3 * 12, 5, t["muted"], 2.5) for i in range(8))
-        body = at(x1, y1, inside + f'<g class="cv">{cover(t["a"], G, "Volume 1")}</g>')
-        body += text(x1 + 172, y1 + 82, "Volume 1", 32, P, "display") + text(x1 + 172, y1 + 118, "Published August 2026", 22, t["muted"])
-        draft = f'<rect class="dr" width="142" height="192" rx="6" fill="{t["panel"]}" stroke="{t["c"]}" stroke-width="3"/>'
-        draft += "".join(f'<path class="wr" style="animation-delay:{i * .55:.2f}s" pathLength="1" d="M22 {34 + i * 21}H{x}" stroke="{P if i else t["c"]}" stroke-width="5" stroke-linecap="round"/>'
-                         for i, x in enumerate((84, 118, 108, 120, 96, 74)))
-        draft += at(82, 158, f'<g class="pen"><path d="M0 0L6 -16L52 -62L64 -50L18 -4Z" fill="{t["b"]}"/><path d="M0 0L6 -16L18 -4Z" fill="{P}"/></g>')
-        body += at(x2, y2, draft)
-        body += text(x2 + 172, y2 + 82, "Volume 2", 32, P, "display") + text(x2 + 172, y2 + 118, "Being written now", 22, t["muted"])
-        files[filename] = svg(w, h, "Code in Python, Think in AI. Volume 1 was published in August 2026. Volume 2 is being written.", css, body, ("display", "sans"), t)
+    files["project-codereveal.svg"] = project(t, "CODEREVEAL", ("Makes unfamiliar", "codebases readable"), scene, css)
     return files
 
 
 def draw_all(t):
-    return hero(t) | about(t) | buttons(t) | headings(t) | pipeline(t) | bookshelf(t) | projects(t) | publications(t)
+    return hero(t) | about(t) | buttons(t) | headings(t) | pipeline(t) | bookshelf(t) | projects(t)

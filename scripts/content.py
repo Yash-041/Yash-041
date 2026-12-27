@@ -26,12 +26,13 @@ CARDS = {
         ],
         "tags": ["FastAPI", "OpenAI", "Gemini", "ChromaDB", "Streamlit"],
     },
-    "books": {
-        "title": "Code in Python, Think in AI",
-        "note": "Co-authored with Kripa Shankar Sharma",
-        "rows": [
-            ("Volume 1", "Python fundamentals meet AI engineering: **OOP, AsyncIO, algorithmic problem-solving** and clean workflows. On **Amazon, Flipkart and NotionPress**."),
-            ("Volume 2", "The full path to production: **enterprise RAG, agentic workflows**, FastAPI model serving, Docker and evaluation pipelines. Being written now."),
-        ],
-    },
+}
+
+BOOK = {
+    "title": "Code in Python, Think in AI",
+    "note": "co-authored with Kripa Shankar Sharma",
+    "volumes": [
+        ("Volume 1", "Published August 2026", "Python fundamentals meet AI engineering: OOP, AsyncIO, algorithms. Written with Kripa Shankar Sharma. On Amazon, Flipkart and NotionPress."),
+        ("Volume 2", "Being written now", "The path to production: enterprise RAG, agentic workflows, FastAPI model serving, Docker and evaluation pipelines."),
+    ],
 }
